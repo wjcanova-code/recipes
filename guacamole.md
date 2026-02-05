@@ -1,6 +1,5 @@
 # Ingredients
 - Avocado
-- Lemon
+- Lime
 - salt
-
 # Instructions
